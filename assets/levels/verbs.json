@@ -1,0 +1,72 @@
+[
+  {
+    "id": 801,
+    "category": "Verbs",
+    "clue": "To speak very softly, using only breath without vibrating the vocal cords, so only nearby listeners can hear",
+    "answer": "WHISPER",
+    "difficulty": "easy"
+  },
+  {
+    "id": 802,
+    "category": "Verbs",
+    "clue": "To spend winter in a deep, sleep-like dormant state of greatly reduced metabolism, as bears and bats do",
+    "answer": "HIBERNATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 803,
+    "category": "Verbs",
+    "clue": "To plan and follow a course of travel through an area, especially across water or through the air",
+    "answer": "NAVIGATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 804,
+    "category": "Verbs",
+    "clue": "To change from a liquid into a vapour or gas, typically as a result of being heated",
+    "answer": "EVAPORATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 805,
+    "category": "Verbs",
+    "clue": "To move from one region or habitat to another, often on a seasonal cycle in search of food or warmth",
+    "answer": "MIGRATE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 806,
+    "category": "Verbs",
+    "clue": "To disguise something by altering its appearance so that it blends into the surrounding environment",
+    "answer": "CAMOUFLAGE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 807,
+    "category": "Verbs",
+    "clue": "To dig carefully into the ground or a site, especially to uncover buried artefacts, foundations, or fossils",
+    "answer": "EXCAVATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 808,
+    "category": "Verbs",
+    "clue": "To light something up brightly, or to make a subject clearer and easier for others to understand",
+    "answer": "ILLUMINATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 809,
+    "category": "Verbs",
+    "clue": "To carry pollen from one flower to another, enabling fertilisation and the production of seeds or fruit",
+    "answer": "POLLINATE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 810,
+    "category": "Verbs",
+    "clue": "To undergo a chemical process in which microorganisms break down sugars into alcohol, acids, or gases",
+    "answer": "FERMENT",
+    "difficulty": "hard"
+  }
+]

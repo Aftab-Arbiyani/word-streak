@@ -1,0 +1,77 @@
+name: word_streak
+description: A daily word-puzzle game with a streak retention system. Offline-first, no backend required.
+publish_to: 'none'
+version: 1.0.0+1
+
+# ── SDK constraints ──────────────────────────────────────────────────────────
+# Pinned to Flutter 3.24.x — the same stable release used by the sibling
+# Emoji Guess app so both apps share a build environment.
+# Do not widen these constraints without verifying package compatibility.
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+# ── Dependencies ─────────────────────────────────────────────────────────────
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management — Riverpod 2.x with manual providers.
+  # Matches the sibling app. riverpod_annotation + build_runner can be added
+  # in later milestones if code-gen is desired.
+  flutter_riverpod: ^2.5.1
+
+  # Local persistence — shared_preferences chosen for the same reasons as the
+  # sibling app: all persisted state (coins, streak, completed levels, settings)
+  # maps naturally to simple key-value pairs. See README → "Local Persistence".
+  shared_preferences: ^2.3.1
+
+  # Audio — same package as sibling. All calls are hidden behind AudioService
+  # so the app runs silently if no audio assets are present.
+  audioplayers: ^6.0.0
+
+  # Ads — Google Mobile Ads 8.x + UMP consent (GDPR/EEA + UK).
+  # Version 8.0.0 is compatible with Gradle 9.x (avoids the 'configurations.all'
+  # error that affected 5.x with AGP 8+).
+  # Test IDs are used automatically in debug builds — see ad_constants.dart.
+  google_mobile_ads: ^8.0.0
+
+  # Connectivity check before showing ads or rewarded-ad buttons.
+  connectivity_plus: ^6.0.5
+
+  # Cross-promotion — opens Play Store links for sibling apps.
+  url_launcher: ^6.3.0
+
+  # Install detection — filters already-installed sibling apps from the promo
+  # list. Works on Android 11+ with <queries> in AndroidManifest.xml.
+  # Returns false on iOS (safe fallback: promo is shown).
+  installed_apps: ^1.4.0
+
+# ── Dev dependencies ─────────────────────────────────────────────────────────
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+# ── Flutter config ────────────────────────────────────────────────────────────
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Category practice puzzle files. Auto-discovered by LevelLoaderService
+    # via AssetManifest at runtime. To add a new category, drop a .json file
+    # here and run `flutter pub get` — no code changes required.
+    - assets/levels/
+
+    # Daily puzzle pool. Loaded by DailySelectorService.
+    # Expand this file to 365+ entries before the first full year of operation.
+    - assets/daily/
+
+    # Cross-promotion config and sibling app icons.
+    # Replace assets/cross_promo/icons/emoji_guess.png with the real icon
+    # before release (the widget falls back to a letter avatar if missing).
+    - assets/cross_promo/
+
+    # Audio stubs — add .mp3 files here when audio assets are available.
+    # AudioService runs silently without them.
+    # - assets/audio/

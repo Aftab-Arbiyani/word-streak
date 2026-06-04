@@ -1,0 +1,107 @@
+[
+  {
+    "id": 401,
+    "category": "Nature",
+    "clue": "A mountain or hill with a vent through which molten rock, ash, and gases erupt from deep within the Earth",
+    "answer": "VOLCANO",
+    "difficulty": "easy"
+  },
+  {
+    "id": 402,
+    "category": "Nature",
+    "clue": "A violent, narrow column of rotating air extending from a thunderstorm cloud all the way down to the ground",
+    "answer": "TORNADO",
+    "difficulty": "easy"
+  },
+  {
+    "id": 403,
+    "category": "Nature",
+    "clue": "A slow-moving river of ice formed from many centuries of compressed snow, carving valleys as it advances",
+    "answer": "GLACIER",
+    "difficulty": "medium"
+  },
+  {
+    "id": 404,
+    "category": "Nature",
+    "clue": "A sudden rapid mass of snow and ice that rushes down a steep mountain slope with enormous destructive force",
+    "answer": "AVALANCHE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 405,
+    "category": "Nature",
+    "clue": "An arc of colours visible in the sky when sunlight passes through water droplets and is bent into its component spectrum",
+    "answer": "RAINBOW",
+    "difficulty": "easy"
+  },
+  {
+    "id": 406,
+    "category": "Nature",
+    "clue": "A series of long ocean waves triggered by an underwater earthquake, landslide, or volcanic eruption",
+    "answer": "TSUNAMI",
+    "difficulty": "medium"
+  },
+  {
+    "id": 407,
+    "category": "Nature",
+    "clue": "A sudden, intense electrical discharge that occurs between storm clouds or from a cloud to the ground",
+    "answer": "LIGHTNING",
+    "difficulty": "easy"
+  },
+  {
+    "id": 408,
+    "category": "Nature",
+    "clue": "A flow of water that cascades vertically over a rock ledge or cliff face into a pool or river below",
+    "answer": "WATERFALL",
+    "difficulty": "easy"
+  },
+  {
+    "id": 409,
+    "category": "Nature",
+    "clue": "A large rotating tropical storm system with sustained powerful winds, formed over warm ocean waters",
+    "answer": "HURRICANE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 410,
+    "category": "Nature",
+    "clue": "A mineral deposit shaped like an icicle that hangs from the ceiling of a cave, built up slowly by dripping water",
+    "answer": "STALACTITE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 411,
+    "category": "Nature",
+    "clue": "Ground that remains continuously frozen throughout the year, found beneath the surface in Arctic and subarctic regions",
+    "answer": "PERMAFROST",
+    "difficulty": "hard"
+  },
+  {
+    "id": 412,
+    "category": "Nature",
+    "clue": "One of the two annual points when the sun reaches its greatest distance from the equator, giving the longest or shortest day",
+    "answer": "SOLSTICE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 413,
+    "category": "Nature",
+    "clue": "The twice-yearly moment when the sun crosses the equator and day and night are of approximately equal length everywhere on Earth",
+    "answer": "EQUINOX",
+    "difficulty": "medium"
+  },
+  {
+    "id": 414,
+    "category": "Nature",
+    "clue": "A long, narrow, deep coastal inlet flanked by steep cliffs, carved by the erosive action of a glacier",
+    "answer": "FJORD",
+    "difficulty": "medium"
+  },
+  {
+    "id": 415,
+    "category": "Nature",
+    "clue": "A deep gorge with steep rocky walls, typically formed by a river cutting through rock over thousands of years",
+    "answer": "CANYON",
+    "difficulty": "easy"
+  }
+]

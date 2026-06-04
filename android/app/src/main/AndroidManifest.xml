@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Word Streak — Android manifest.
+
+  NOTE ON PACKAGE NAME
+  Replace "com.yourstudio.wordstreak" with your real Play Console package name
+  everywhere in this file AND in AdConstants.wordStreakPackage before first
+  release. Reserve the package name in Play Console before publishing — it
+  cannot be changed after the first release.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required by google_mobile_ads for fetching ads -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Word Streak"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/NormalTheme" />
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <!--
+          AdMob App ID.
+          TODO: replace value with your live AdMob Android App ID before release.
+          Must match AdConstants.androidAppId in lib/core/constants/ad_constants.dart.
+          The value below is Google's public test App ID — safe for development.
+        -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+        <!--                ↑ TEST ID — replace with live ID before release     -->
+
+    </application>
+
+    <!--
+      ── Android 11+ package visibility ───────────────────────────────────────
+      Required for:
+        1. installed_apps: isAppInstalled() — checks if sibling apps are present
+           so CrossPromoService can filter them from the promo list.
+        2. url_launcher: launchUrl() — opens Play Store and https:// links.
+
+      Add one <package> entry per sibling app you want to detect.
+      If a package name changes, update BOTH this file AND
+      assets/cross_promo/cross_promo.json.
+    -->
+    <queries>
+
+        <!-- Emoji Guess sibling app — enables install detection -->
+        <package android:name="com.yourstudio.emojiguess" />
+
+        <!-- Enables url_launcher to open https:// store URLs -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+
+        <!-- Enables url_launcher to open market:// Play Store deep links -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="market" />
+        </intent>
+
+    </queries>
+
+</manifest>

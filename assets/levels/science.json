@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1001,
+    "category": "Science",
+    "clue": "The natural force of attraction that pulls objects with mass toward each other, keeping planets in orbit around stars",
+    "answer": "GRAVITY",
+    "difficulty": "easy"
+  },
+  {
+    "id": 1002,
+    "category": "Science",
+    "clue": "The process by which plants use sunlight, water, and carbon dioxide to produce food and release oxygen as a by-product",
+    "answer": "PHOTOSYNTHESIS",
+    "difficulty": "hard"
+  },
+  {
+    "id": 1003,
+    "category": "Science",
+    "clue": "The gradual change in living species over many generations, driven primarily by the mechanism of natural selection",
+    "answer": "EVOLUTION",
+    "difficulty": "medium"
+  },
+  {
+    "id": 1004,
+    "category": "Science",
+    "clue": "The smallest unit of a substance that retains all its chemical properties, consisting of two or more atoms bonded together",
+    "answer": "MOLECULE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 1005,
+    "category": "Science",
+    "clue": "The blocking of light from one celestial body by another that passes between it and the observer",
+    "answer": "ECLIPSE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 1006,
+    "category": "Science",
+    "clue": "The passive movement of water through a semi-permeable membrane from a region of lower to higher solute concentration",
+    "answer": "OSMOSIS",
+    "difficulty": "hard"
+  },
+  {
+    "id": 1007,
+    "category": "Science",
+    "clue": "A resistive force that opposes the relative motion or tendency of motion between two surfaces in contact",
+    "answer": "FRICTION",
+    "difficulty": "easy"
+  },
+  {
+    "id": 1008,
+    "category": "Science",
+    "clue": "The force produced by moving electric charges, responsible for attraction between opposite magnetic poles",
+    "answer": "MAGNETISM",
+    "difficulty": "medium"
+  },
+  {
+    "id": 1009,
+    "category": "Science",
+    "clue": "A coiled thread-like structure inside a cell nucleus that carries genetic information encoded in DNA",
+    "answer": "CHROMOSOME",
+    "difficulty": "hard"
+  },
+  {
+    "id": 1010,
+    "category": "Science",
+    "clue": "The layer of gases surrounding a planet, held in place by gravitational force and vital for sustaining life",
+    "answer": "ATMOSPHERE",
+    "difficulty": "easy"
+  }
+]

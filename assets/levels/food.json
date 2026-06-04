@@ -1,0 +1,107 @@
+[
+  {
+    "id": 201,
+    "category": "Food",
+    "clue": "A creamy, green-fleshed fruit with a large central pit, often mashed into a popular dip or spread on toast",
+    "answer": "AVOCADO",
+    "difficulty": "easy"
+  },
+  {
+    "id": 202,
+    "category": "Food",
+    "clue": "Long, thin pasta strands traditionally served with a tomato-based sauce or a slow-cooked meat ragu",
+    "answer": "SPAGHETTI",
+    "difficulty": "easy"
+  },
+  {
+    "id": 203,
+    "category": "Food",
+    "clue": "A warm, sweet spice made from the dried inner bark of tropical trees, widely used in baking and hot drinks",
+    "answer": "CINNAMON",
+    "difficulty": "easy"
+  },
+  {
+    "id": 204,
+    "category": "Food",
+    "clue": "A green vegetable with dense, tree-like flowering heads and a thick central stalk, closely related to cauliflower",
+    "answer": "BROCCOLI",
+    "difficulty": "easy"
+  },
+  {
+    "id": 205,
+    "category": "Food",
+    "clue": "The fleshy, umbrella-shaped fruiting body of a fungus, harvested in many edible varieties for cooking",
+    "answer": "MUSHROOM",
+    "difficulty": "easy"
+  },
+  {
+    "id": 206,
+    "category": "Food",
+    "clue": "A thistle-related vegetable with overlapping tough outer leaves and a prized tender edible heart at its centre",
+    "answer": "ARTICHOKE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 207,
+    "category": "Food",
+    "clue": "A flaky, crescent-shaped pastry made from rich laminated dough, a hallmark of French bakeries",
+    "answer": "CROISSANT",
+    "difficulty": "medium"
+  },
+  {
+    "id": 208,
+    "category": "Food",
+    "clue": "A medium-hot green chili pepper commonly used as a spicy topping or ingredient in Mexican and Tex-Mex dishes",
+    "answer": "JALAPENO",
+    "difficulty": "medium"
+  },
+  {
+    "id": 209,
+    "category": "Food",
+    "clue": "A flour tortilla folded around melted cheese and optional fillings, then cooked on a griddle until golden and crispy",
+    "answer": "QUESADILLA",
+    "difficulty": "medium"
+  },
+  {
+    "id": 210,
+    "category": "Food",
+    "clue": "A round red fruit filled with jewel-like juice-coated seeds, native to the Middle East and prized for its rich flavour",
+    "answer": "POMEGRANATE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 211,
+    "category": "Food",
+    "clue": "A bright orange autumn fruit that is astringent and bitter when unripe but becomes honey-sweet once fully ripe",
+    "answer": "PERSIMMON",
+    "difficulty": "hard"
+  },
+  {
+    "id": 212,
+    "category": "Food",
+    "clue": "An aromatic spice from the ginger family with a warm, floral flavour used in both sweet desserts and savoury dishes",
+    "answer": "CARDAMOM",
+    "difficulty": "hard"
+  },
+  {
+    "id": 213,
+    "category": "Food",
+    "clue": "Young green soybeans served in their fuzzy pods as a protein-rich snack, common in Japanese cuisine",
+    "answer": "EDAMAME",
+    "difficulty": "medium"
+  },
+  {
+    "id": 214,
+    "category": "Food",
+    "clue": "A long, green summer squash often sliced for stir-fries, spiralised as a pasta substitute, or baked into bread",
+    "answer": "ZUCCHINI",
+    "difficulty": "easy"
+  },
+  {
+    "id": 215,
+    "category": "Food",
+    "clue": "A delicate, red bramble fruit made up of many tiny drupelets, sweet-tart in flavour and popular in jams and desserts",
+    "answer": "RASPBERRY",
+    "difficulty": "easy"
+  }
+]

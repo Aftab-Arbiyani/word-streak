@@ -1,0 +1,72 @@
+[
+  {
+    "id": 901,
+    "category": "Places",
+    "clue": "A landform almost entirely surrounded by water on three sides and connected to a larger mainland at one end",
+    "answer": "PENINSULA",
+    "difficulty": "hard"
+  },
+  {
+    "id": 902,
+    "category": "Places",
+    "clue": "A scattered group or chain of islands spread across an expanse of open sea",
+    "answer": "ARCHIPELAGO",
+    "difficulty": "hard"
+  },
+  {
+    "id": 903,
+    "category": "Places",
+    "clue": "A broad, elevated area of relatively flat land that rises sharply above the surrounding terrain",
+    "answer": "PLATEAU",
+    "difficulty": "medium"
+  },
+  {
+    "id": 904,
+    "category": "Places",
+    "clue": "The widened tidal mouth of a river where it meets the sea, mixing fresh and salt water in a brackish zone",
+    "answer": "ESTUARY",
+    "difficulty": "hard"
+  },
+  {
+    "id": 905,
+    "category": "Places",
+    "clue": "A shallow body of water separated from the open sea by a natural barrier of sand, coral, or rock",
+    "answer": "LAGOON",
+    "difficulty": "medium"
+  },
+  {
+    "id": 906,
+    "category": "Places",
+    "clue": "A vast, flat, treeless Arctic region with permanently frozen subsoil and low-growing mosses and shrubs",
+    "answer": "TUNDRA",
+    "difficulty": "medium"
+  },
+  {
+    "id": 907,
+    "category": "Places",
+    "clue": "A tropical grassland with widely spaced trees, home to many large grazing animals and their predators",
+    "answer": "SAVANNA",
+    "difficulty": "easy"
+  },
+  {
+    "id": 908,
+    "category": "Places",
+    "clue": "A fan-shaped landform at a river's mouth where it splits into smaller channels before entering a sea or lake",
+    "answer": "DELTA",
+    "difficulty": "medium"
+  },
+  {
+    "id": 909,
+    "category": "Places",
+    "clue": "A dense tropical forest receiving very high annual rainfall, home to the greatest biodiversity on Earth",
+    "answer": "RAINFOREST",
+    "difficulty": "easy"
+  },
+  {
+    "id": 910,
+    "category": "Places",
+    "clue": "A vast, flat grassland with few trees, found across parts of Europe and Asia, with extreme seasonal temperatures",
+    "answer": "STEPPE",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 601,
+    "category": "Objects",
+    "clue": "A navigation instrument with a magnetized needle that always aligns itself to point toward magnetic north",
+    "answer": "COMPASS",
+    "difficulty": "easy"
+  },
+  {
+    "id": 602,
+    "category": "Objects",
+    "clue": "An optical instrument that uses lenses or mirrors to collect light and magnify distant objects for observation",
+    "answer": "TELESCOPE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 603,
+    "category": "Objects",
+    "clue": "A laboratory instrument that uses lenses to magnify objects far too small to be seen with the unaided eye",
+    "answer": "MICROSCOPE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 604,
+    "category": "Objects",
+    "clue": "A printed or digital system that organises the days, weeks, and months of a year in a structured grid",
+    "answer": "CALENDAR",
+    "difficulty": "easy"
+  },
+  {
+    "id": 605,
+    "category": "Objects",
+    "clue": "An instrument for measuring temperature, typically using the expansion of a liquid or a digital sensor",
+    "answer": "THERMOMETER",
+    "difficulty": "medium"
+  },
+  {
+    "id": 606,
+    "category": "Objects",
+    "clue": "A folding canopy stretched over a central frame and handle, used as portable shelter from rain or strong sun",
+    "answer": "UMBRELLA",
+    "difficulty": "easy"
+  },
+  {
+    "id": 607,
+    "category": "Objects",
+    "clue": "A bag with two adjustable shoulder straps designed to be worn on a person's back when walking or hiking",
+    "answer": "BACKPACK",
+    "difficulty": "easy"
+  },
+  {
+    "id": 608,
+    "category": "Objects",
+    "clue": "A portable light source with a transparent or translucent case that protects a flame or bulb from wind",
+    "answer": "LANTERN",
+    "difficulty": "easy"
+  },
+  {
+    "id": 609,
+    "category": "Objects",
+    "clue": "An ancient timekeeping device that shows the hour by the position of a shadow cast by sunlight onto a marked surface",
+    "answer": "SUNDIAL",
+    "difficulty": "medium"
+  },
+  {
+    "id": 610,
+    "category": "Objects",
+    "clue": "A timekeeping device with two glass bulbs connected by a narrow neck, through which sand flows at a measured rate",
+    "answer": "HOURGLASS",
+    "difficulty": "medium"
+  }
+]

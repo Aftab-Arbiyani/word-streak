@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "category": "Animals",
+    "clue": "A flightless seabird with black and white feathers that swims expertly in cold ocean waters",
+    "answer": "PENGUIN",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "category": "Animals",
+    "clue": "An intelligent marine mammal known for leaping from the water and communicating with clicks and whistles",
+    "answer": "DOLPHIN",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "category": "Animals",
+    "clue": "The tallest living land animal, with an extraordinarily long neck used to browse leaves from the tops of trees",
+    "answer": "GIRAFFE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "category": "Animals",
+    "clue": "The largest land animal, recognized by its long flexible trunk used for grasping, drinking, and communicating",
+    "answer": "ELEPHANT",
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "category": "Animals",
+    "clue": "A tall wading bird with distinctive pink plumage that often stands on one leg in shallow tropical waters",
+    "answer": "FLAMINGO",
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "category": "Animals",
+    "clue": "A sea creature with eight flexible arms, three hearts, and the ability to squeeze through surprisingly tiny openings",
+    "answer": "OCTOPUS",
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "category": "Animals",
+    "clue": "A small nocturnal mammal covered in short spines that curls into a tight ball when threatened by a predator",
+    "answer": "HEDGEHOG",
+    "difficulty": "medium"
+  },
+  {
+    "id": 8,
+    "category": "Animals",
+    "clue": "A reptile famous for changing its skin color and having eyes that can rotate and focus independently of each other",
+    "answer": "CHAMELEON",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9,
+    "category": "Animals",
+    "clue": "An egg-laying mammal from Australia with a duck-like bill and webbed feet that detects prey using electroreception",
+    "answer": "PLATYPUS",
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "category": "Animals",
+    "clue": "An Arctic whale known for its single long spiral tusk, which is actually an elongated upper tooth",
+    "answer": "NARWHAL",
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "category": "Animals",
+    "clue": "A fierce, stocky predator of northern forests known for remarkable strength and endurance far beyond its modest size",
+    "answer": "WOLVERINE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 12,
+    "category": "Animals",
+    "clue": "A shy, scale-covered mammal that curls into a tight ball for defence and feeds almost entirely on ants and termites",
+    "answer": "PANGOLIN",
+    "difficulty": "hard"
+  },
+  {
+    "id": 13,
+    "category": "Animals",
+    "clue": "A permanently aquatic salamander with feathery external gills that retains its juvenile body form throughout its entire life",
+    "answer": "AXOLOTL",
+    "difficulty": "hard"
+  },
+  {
+    "id": 14,
+    "category": "Animals",
+    "clue": "The world's largest rodent, a highly social semi-aquatic animal native to South American rivers and grasslands",
+    "answer": "CAPYBARA",
+    "difficulty": "hard"
+  },
+  {
+    "id": 15,
+    "category": "Animals",
+    "clue": "A small burrowing mammal from southern Africa known for standing upright on its hind legs as a group lookout",
+    "answer": "MEERKAT",
+    "difficulty": "easy"
+  }
+]

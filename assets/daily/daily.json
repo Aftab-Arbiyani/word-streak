@@ -1,0 +1,282 @@
+[
+  {
+    "id": 9001,
+    "category": "Animals",
+    "clue": "The seasonal mass movement of birds, fish, or other animals traveling to a new region for food, warmth, or breeding",
+    "answer": "MIGRATION",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9002,
+    "category": "Nature",
+    "clue": "The production and emission of light by a living organism through a chemical reaction within its body, seen in fireflies and deep-sea creatures",
+    "answer": "BIOLUMINESCENCE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9003,
+    "category": "Animals",
+    "clue": "A state of extended winter dormancy entered by some animals, marked by greatly slowed breathing, heartbeat, and body temperature",
+    "answer": "HIBERNATION",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9004,
+    "category": "Science",
+    "clue": "A named pattern of stars as seen from Earth, used for centuries to navigate and to tell stories about myths and seasons",
+    "answer": "CONSTELLATION",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9005,
+    "category": "Nature",
+    "clue": "The chance and pleasant discovery of something useful or agreeable while looking for something else entirely",
+    "answer": "SERENDIPITY",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9006,
+    "category": "Objects",
+    "clue": "A complex, winding network of paths or passages designed to disorient those who enter and make finding the exit difficult",
+    "answer": "LABYRINTH",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9007,
+    "category": "Science",
+    "clue": "The dramatic biological transformation of a caterpillar into a butterfly, or a tadpole into a frog",
+    "answer": "METAMORPHOSIS",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9008,
+    "category": "Objects",
+    "clue": "The dark outline of a shape or figure visible against a brighter background, showing only its outer form",
+    "answer": "SILHOUETTE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9009,
+    "category": "Nature",
+    "clue": "A state of perfect calm and peaceful stillness, free from disturbance, noise, or agitation",
+    "answer": "TRANQUILITY",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9010,
+    "category": "Objects",
+    "clue": "The decorative art of skilled, stylised handwriting or lettering, practised as both a craft and a visual art form",
+    "answer": "CALLIGRAPHY",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9011,
+    "category": "Science",
+    "clue": "A long-distance running race of just over twenty-six miles, named after a famous ancient Greek battle",
+    "answer": "MARATHON",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9012,
+    "category": "Nature",
+    "clue": "A flowering tree or shrub known for its large, fragrant blossoms in white or pink shades, blooming in early spring",
+    "answer": "MAGNOLIA",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9013,
+    "category": "Objects",
+    "clue": "Rounded stones tightly fitted together to form a durable road or path surface, common in historic European city centres",
+    "answer": "COBBLESTONE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9014,
+    "category": "Nature",
+    "clue": "A common wildflower with a bright yellow head that turns into a round white puffball of seeds spread by the wind",
+    "answer": "DANDELION",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9015,
+    "category": "Places",
+    "clue": "A network of underground galleries used as burial chambers, famously found beneath ancient Rome and Paris",
+    "answer": "CATACOMBS",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9016,
+    "category": "Animals",
+    "clue": "A small mammal covered in long, sharp quills used as a defensive weapon, native to forests and grasslands worldwide",
+    "answer": "PORCUPINE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9017,
+    "category": "Animals",
+    "clue": "The only bird capable of hovering in mid-air and flying backwards, with wings that beat dozens of times per second",
+    "answer": "HUMMINGBIRD",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9018,
+    "category": "Objects",
+    "clue": "A recreational device consisting of a strong, flexible mat attached to a metal frame by springs, used for bouncing",
+    "answer": "TRAMPOLINE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9019,
+    "category": "Places",
+    "clue": "A large, grand church that serves as the seat of a bishop and is typically the most important church in a diocese",
+    "answer": "CATHEDRAL",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9020,
+    "category": "Nature",
+    "clue": "A hazardous mixture of loose sand saturated with water that acts like a liquid, trapping anything that sinks into it",
+    "answer": "QUICKSAND",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9021,
+    "category": "Food",
+    "clue": "A small, easy-to-peel citrus fruit with bright orange skin, sweeter and less acidic than a standard orange",
+    "answer": "TANGERINE",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9022,
+    "category": "Food",
+    "clue": "A rich, golden-brown confection made by heating sugar until it melts and darkens, with a characteristic buttery flavour",
+    "answer": "CARAMEL",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9023,
+    "category": "Nature",
+    "clue": "A severe winter storm combining heavy snowfall with strong winds that dramatically reduces visibility",
+    "answer": "BLIZZARD",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9024,
+    "category": "Nature",
+    "clue": "A succulent plant native to dry, arid regions, storing water in its thick fleshy stems and often protected by sharp spines",
+    "answer": "CACTUS",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9025,
+    "category": "Objects",
+    "clue": "A woodwind musical instrument with a curved metal body and a single-reed mouthpiece, invented in the nineteenth century",
+    "answer": "SAXOPHONE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9026,
+    "category": "Objects",
+    "clue": "A tube-shaped optical device that uses mirrors or prisms to allow viewing of objects that are not in the direct line of sight",
+    "answer": "PERISCOPE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9027,
+    "category": "Animals",
+    "clue": "A very large seabird with an exceptionally long wingspan, capable of gliding vast distances over open ocean without landing",
+    "answer": "ALBATROSS",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9028,
+    "category": "Food",
+    "clue": "A tropical fruit with yellow-orange flesh and a sweet, slightly musky flavour, growing on trees in warm climates",
+    "answer": "PAPAYA",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9029,
+    "category": "Objects",
+    "clue": "An ancient counting device consisting of beads threaded on rods within a frame, used for arithmetic before modern calculators",
+    "answer": "ABACUS",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9030,
+    "category": "Nature",
+    "clue": "An optical illusion seen in hot deserts or on roads, where light refraction makes the horizon appear to shimmer like water",
+    "answer": "MIRAGE",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9031,
+    "category": "Nature",
+    "clue": "A seasonal wind that reverses direction between summer and winter, bringing heavy rainfall to South and Southeast Asia",
+    "answer": "MONSOON",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9032,
+    "category": "Animals",
+    "clue": "The larval stage of a butterfly or moth, a slow-moving creature that feeds on leaves and eventually forms a chrysalis",
+    "answer": "CATERPILLAR",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9033,
+    "category": "Nature",
+    "clue": "A mineral deposit that grows upward from the floor of a cave, formed by dripping water depositing dissolved minerals",
+    "answer": "STALAGMITE",
+    "difficulty": "hard"
+  },
+  {
+    "id": 9034,
+    "category": "Animals",
+    "clue": "A large, thick-skinned herbivore from Africa and Asia with one or two horns on its snout and poor eyesight",
+    "answer": "RHINOCEROS",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9035,
+    "category": "Food",
+    "clue": "The world's most expensive spice by weight, made from the dried stigmas of a purple crocus flower, giving food a golden hue",
+    "answer": "SAFFRON",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9036,
+    "category": "Places",
+    "clue": "A dome-shaped shelter built from blocks of compacted snow, traditionally used as a temporary winter home in Arctic regions",
+    "answer": "IGLOO",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9037,
+    "category": "Nature",
+    "clue": "A type of white, rounded cloud with a flat base and puffy top, commonly associated with fair weather on sunny days",
+    "answer": "CUMULUS",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9038,
+    "category": "Animals",
+    "clue": "An arachnid with a segmented tail ending in a venomous sting, native to warm, arid climates across the world",
+    "answer": "SCORPION",
+    "difficulty": "medium"
+  },
+  {
+    "id": 9039,
+    "category": "Objects",
+    "clue": "A soft, luxurious fabric with a dense, short pile that creates a smooth surface and a rich, tactile appearance",
+    "answer": "VELVET",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9040,
+    "category": "Animals",
+    "clue": "A soft-bodied sea creature with a transparent bell-shaped body and trailing tentacles, found in all the world's oceans",
+    "answer": "JELLYFISH",
+    "difficulty": "easy"
+  }
+]
